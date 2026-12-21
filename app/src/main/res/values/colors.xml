@@ -3,5 +3,19 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
     <color name="purple_neon">#A020F0</color>
-    <color name="text_secondary">#757575</color>
+
+
+    <color name="bg_screen">#FAF7F5</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_hero">#08216E</color>
+    <color name="bg_soft_badge">#FDE8EE</color>
+    <color name="bg_place_pill">#FFF2EC</color>
+    <color name="accent_teal">#EF3B50</color>
+    <color name="accent_purple">#7C5580</color>
+    <color name="accent_peach">#FBD3BE</color>
+    <color name="text_primary">#08216E</color>
+    <color name="text_secondary">#7C5580</color>
+    <color name="stroke_subtle">#F2D5DD</color>
+
+
 </resources>
